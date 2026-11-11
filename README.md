@@ -13,10 +13,11 @@ Desarrollador backend y estudiante de Ingeniería de Sistemas y Computación en 
 
 ### 🛠️ Tecnologías
 
-**Backend:** Java 21 · Spring Boot · Spring Security · JWT · Spring Data JPA / Hibernate · MapStruct · Lombok · Node.js  
+**Backend:** Java 21 · Spring Boot · Spring Security · JWT · Spring Data JPA / Hibernate · MapStruct · Lombok · Node.js · Microservicios  
 **Frontend:** Angular · TypeScript · HTML · CSS / SCSS  
 **Bases de datos:** PostgreSQL · MongoDB · Oracle  
-**DevOps y herramientas:** Docker · GitHub Actions · Vercel · Railway · Gradle · Git
+**Mensajería y observabilidad:** RabbitMQ · Prometheus · Grafana  
+**DevOps y herramientas:** Docker · Jenkins · GitHub Actions · Vercel · Railway · Gradle · Git
 
 [![Tecnologías](https://skillicons.dev/icons?i=java,spring,nodejs,angular,ts,html,css,sass,postgres,mongodb,docker,githubactions,vercel,gradle,git)](https://skillicons.dev)
 
@@ -26,6 +27,8 @@ Desarrollador backend y estudiante de Ingeniería de Sistemas y Computación en 
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| **[System HR](https://github.com/MICROSERVICIOSUQ/System_HR)** | Sistema distribuido de recursos humanos con 7 microservicios en 4 lenguajes: API Gateway con JWT, comunicación síncrona con circuit breaker y asíncrona por eventos, una base de datos por servicio, pipelines en Jenkins y observabilidad. Trabajo en equipo. | Spring Boot · Node.js/TS · FastAPI · Go · RabbitMQ · PostgreSQL · Docker · Prometheus/Grafana |
+| **[Gestión de Empleados](https://github.com/MICROSERVICIOSUQ/Gestion-Empleados)** | Microservicio REST para el registro y consulta de empleados, con arquitectura en capas y manejo centralizado de errores. Trabajo en equipo. | Java 21 · Spring Boot 3.4 · Docker |
 | **[FlyTrack API](https://github.com/MiltonGomez775/BackendVuelos)** | API REST para gestión de vuelos, reservas, reclamos de equipaje y notificaciones, con roles (pasajero, operador, admin). Pruebas unitarias, Docker y CI con GitHub Actions. | Spring Boot · PostgreSQL · JWT · WebSocket · Docker |
 | **[FlyTrack Web](https://github.com/MiltonGomez775/FrontendVuelos)** | Frontend de FlyTrack con paneles para pasajeros y operadores. Desplegado en Vercel con pipeline automático. [Demo →](https://frontend-vuelos.vercel.app) | Angular 21 · TypeScript |
 | **[Gestión Inmobiliaria API](https://github.com/MiltonGomez775/ProyectoFinalSoftwareII)** | Backend para administrar inmuebles, agenda de disponibilidad y citas de visita, con autenticación JWT y recuperación de contraseña. Trabajo en equipo con PRs. | Spring Boot · MongoDB · Spring Security |
