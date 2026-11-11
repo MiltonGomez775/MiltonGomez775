@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hola, soy Milton Gómez 👋
 
-<!--
-**MiltonGomez775/MiltonGomez775** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desarrollador Backend Senior — Java · Spring Boot · Node.js · Angular**
 
-Here are some ideas to get you started:
+Desarrollador backend y estudiante de Ingeniería de Sistemas y Computación en la Universidad del Quindío (Armenia, Colombia). Construyo APIs REST seguras con Spring Boot y las conecto con frontends en Angular, desde el modelo de datos hasta el despliegue con Docker y CI/CD.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Proyecto más reciente: **[FlyTrack](https://github.com/MiltonGomez775/BackendVuelos)**, una plataforma de gestión aeroportuaria con API en Spring Boot, frontend en Angular, autenticación JWT por roles y despliegue continuo ([ver demo](https://frontend-vuelos.vercel.app)).
+- 🌱 Ahora mismo: sigo profundizando en Java y me estoy enfocando en **Node.js**
+- 💼 Abierto a nuevas oportunidades como desarrollador backend
+- 📫 Contacto: [miltoncesargomez@hotmail.com](mailto:miltoncesargomez@hotmail.com) · [milton1rozo2@gmail.com](mailto:milton1rozo2@gmail.com) · [LinkedIn](https://www.linkedin.com/in/milton-cesar-gomez-rozo-a4576b24b)
+
+---
+
+### 🛠️ Tecnologías
+
+**Backend:** Java 21 · Spring Boot · Spring Security · JWT · Spring Data JPA / Hibernate · MapStruct · Lombok · Node.js  
+**Frontend:** Angular · TypeScript · HTML · CSS / SCSS  
+**Bases de datos:** PostgreSQL · MongoDB · Oracle  
+**DevOps y herramientas:** Docker · GitHub Actions · Vercel · Railway · Gradle · Git
+
+[![Tecnologías](https://skillicons.dev/icons?i=java,spring,nodejs,angular,ts,html,css,sass,postgres,mongodb,docker,githubactions,vercel,gradle,git)](https://skillicons.dev)
+
+---
+
+### 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| **[FlyTrack API](https://github.com/MiltonGomez775/BackendVuelos)** | API REST para gestión de vuelos, reservas, reclamos de equipaje y notificaciones, con roles (pasajero, operador, admin). Pruebas unitarias, Docker y CI con GitHub Actions. | Spring Boot · PostgreSQL · JWT · WebSocket · Docker |
+| **[FlyTrack Web](https://github.com/MiltonGomez775/FrontendVuelos)** | Frontend de FlyTrack con paneles para pasajeros y operadores. Desplegado en Vercel con pipeline automático. [Demo →](https://frontend-vuelos.vercel.app) | Angular 21 · TypeScript |
+| **[Gestión Inmobiliaria API](https://github.com/MiltonGomez775/ProyectoFinalSoftwareII)** | Backend para administrar inmuebles, agenda de disponibilidad y citas de visita, con autenticación JWT y recuperación de contraseña. Trabajo en equipo con PRs. | Spring Boot · MongoDB · Spring Security |
+| **[Gestión Inmobiliaria Web](https://github.com/MiltonGomez775/ProyectoFinalSoftwareII_Fronted)** | Cliente web para propietarios y clientes: publicar inmuebles, ver detalle y reservar citas. | Angular 20 (SSR) · TypeScript |
+| **[Ranking de Términos](https://github.com/MiltonGomez775/RankingTerminos)** | Análisis bibliométrico: extrae abstracts de artículos en PDF, rankea los términos más frecuentes y compara el rendimiento de Counting, Radix y Bucket Sort. | Java · Apache PDFBox · Algoritmos |
+| **[Sistema de Exámenes](https://github.com/MiltonGomez775/ProyectoFinalBaseDeDatos)** | Backend en capas para gestionar cursos, grupos, bancos de preguntas, exámenes y resultados. | Spring Boot · JPA · Oracle · MapStruct |
+
+---
+
+<sub>💡 Abierto a oportunidades y a colaborar en proyectos. ¡Escríbame!</sub>
